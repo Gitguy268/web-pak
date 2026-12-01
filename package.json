@@ -24,7 +24,7 @@
     "lz4js": "0.2.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "playwright": "1.65.0",
     "typescript": "7.0.2",
     "vite": "8.3.8",
