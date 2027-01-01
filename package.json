@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "7z-wasm": "1.2.0",
-    "@bokuweb/zstd-wasm": "0.0.27",
+    "@bokuweb/zstd-wasm": "0.0.28",
     "age-encryption": "0.3.1",
     "brotli-wasm": "3.0.1",
     "hash-wasm": "4.13.0",
